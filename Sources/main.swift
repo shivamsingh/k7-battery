@@ -213,7 +213,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             text = " !"
             color = .systemOrange
         } else if monitor.connected, let percent = monitor.percent {
-            text = " \(percent)%"
+            text = " \(percent)"
             if percent <= 15 { color = .systemRed }
         } else {
             text = " –"
